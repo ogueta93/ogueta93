@@ -12,4 +12,4 @@ Right now I'm focused on keeping retro games alive and making them better, with 
 
 - **[SML2 6GC](https://github.com/ogueta93/sml26gc)**: a Game Boy emulator and level editor for
   Super Mario Land 2: 6 Golden Coins. It plays your own cartridge and edited copies of it (levels,
-  objects, the world map, new zones). Windows and Linux.
+  objects, the world map, new zones). Windows, MacOS, Linux and web.
